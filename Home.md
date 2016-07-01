@@ -14,7 +14,7 @@ http://www.mp3car.com/forum/mp3car-technical-hardware/hardware-development/12521
 
 
 ##Stuff used:
-#### Cisbo parking sensor kit
+#### 1.Cisbo parking sensor kit
 
 ![Cisbo Sensor Box](https://github.com/rasikangutkar/ParkingSensor/blob/master/kit.jpg)
 
@@ -22,15 +22,13 @@ After unscrewing..
 
 ![After unscrewing..](https://github.com/rasikangutkar/ParkingSensor/blob/master/board.jpg)
 
-####Arduino Due
+#### 2.Arduino Due
 
 ![Arduino Due..](https://github.com/rasikangutkar/ParkingSensor/blob/master/due.jpg)
 
-Saleae Logic Analyzer
+#### 3.Saleae Logic Analyzer
 
-Bread Board
-
-Jumper wires
+#### 4.Bread Board and Jumper Wires
 
 ##Set up to run this version
 
@@ -107,27 +105,38 @@ We observed that the number of leading zeros (thicker pulses) determines a diffe
 After the leading zeros for 12 and 14 addresses the numeric data 1-6.9ft is stored.
 
 For address 12:
+
 **0000 0000 0000 1**_001_ 0000 0000 0011  ---> 12 data packet followed by integral 1 
 
 **0000 0000 0000 1**_001_ 1001 1100 1 ---> 12 data packet followed by 2
 
 
 For address 14:
+
 **0000 0000 0000 001**_0 0_0000 0000 0011 ---> 14 data packet followed by decimal 1
 
 The bold part represents the address.
+
 The italics part represents the starting sequence for the numeric data.
 
 Observing closely we found that the data sequence for 1-9 was same for address 12 & 14 after each one's starting sequence.
 
 1 - 000000000011
+
 2 - 11001110011
+
 3 - 100110011
+
 4 - 0011000011
+
 5 - 11110010
+
 6 - 1111110
+
 7 - 10000000011
+
 8 - 001111111
+
 9 - 0011110011
 
 Thus, by accessing addresses 12 & 14 we can get the exact shortest distance.
@@ -148,6 +157,7 @@ We then connected only the data pin and observed the results:
 Here lows represented the ones seen previously. Lows longer than 7us represented one while any high represented zero.
 
 ie. 1 = low 7us
+
     0 = high greater than 4us and lesser than 1000us
 
 Instead of having 8/10/12/14 leading zeros we now had half the number of leading zeros i.e. 4/5/6/7.
