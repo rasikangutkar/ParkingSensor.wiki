@@ -17,10 +17,10 @@ http://www.mp3car.com/forum/mp3car-technical-hardware/hardware-development/12521
 #### Cisbo parking sensor kit
 
 ![Cisbo Sensor Box](https://github.com/rasikangutkar/ParkingSensor/blob/master/kit.jpg)
-![After unscrewing..]((https://github.com/rasikangutkar/ParkingSensor/blob/master/board.jpg))
+![After unscrewing..](https://github.com/rasikangutkar/ParkingSensor/blob/master/board.jpg)
 
 ####Arduino Due
-![Arduino Due..]((https://github.com/rasikangutkar/ParkingSensor/blob/master/due.jpg))
+![Arduino Due..](https://github.com/rasikangutkar/ParkingSensor/blob/master/due.jpg)
 
 ####Saleae Logic Analyzer
 
