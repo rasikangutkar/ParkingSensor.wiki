@@ -153,20 +153,22 @@ ie. 1 = low 7us
 Instead of having 8/10/12/14 leading zeros we now had half the number of leading zeros i.e. 4/5/6/7.
 Making use of measuring the Low pulse widths we were then able to get hold of the same data. To measure the pulse low pulse widths you can run [test.ino](https://github.com/rasikangutkar/ParkingSensor/blob/master/test.ino)
 
+   
    int dataPin = 22;
 
-   const int bufferSize =512;
+ 
+      const int bufferSize =512;
 
-   int data[bufferSize];
+    int data[bufferSize];
 
-   const int repeat = 5;
+    const int repeat = 5;
 
-   long time1=0.0;
+    long time1=0.0;
 
-   long time2=0.0;
+    long time2=0.0;
 
 
-   void setup() {
+    void setup() {
 
      pinMode(dataPin,INPUT);
  
@@ -175,7 +177,7 @@ Making use of measuring the Low pulse widths we were then able to get hold of th
    }
 
 
-   void collectData(){
+    void collectData(){
  
     for(int i = 0 ; i < bufferSize; i++){
   
@@ -229,18 +231,18 @@ Making use of measuring the Low pulse widths we were then able to get hold of th
  
     }
 
-   void loop() {
+     void loop() {
   
   
-   collectData();
+     collectData();
   
-   displayData();
+     displayData();
   
-   Serial.println();
+     Serial.println();
 
-   while(1);
+      while(1);
 
-   }
+     }
 
 
 
