@@ -159,7 +159,7 @@ Making use of measuring the Low pulse widths we were then able to get hold of th
  
       const int bufferSize =512;
 
-    int data[bufferSize];
+      int data[bufferSize];
 
     const int repeat = 5;
 
@@ -174,7 +174,7 @@ Making use of measuring the Low pulse widths we were then able to get hold of th
  
     Serial.begin(115200);
 
-   }
+     }
 
 
     void collectData(){
@@ -200,7 +200,7 @@ Making use of measuring the Low pulse widths we were then able to get hold of th
 
      }
 
-   void displayData(){
+      void displayData(){
  
     for(int i = 0 ; i < bufferSize; i++){
       
