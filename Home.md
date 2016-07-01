@@ -4,6 +4,7 @@ Cisbo parking sensor connected via Arduino Due.
 This post describes how to hack into a cisbo parking sensor and connect it to an Arduino Due. The main focus of this post is on understanding the protocol rather than the code... I had come across various links hacking Cisbo parking sensor kits but the protocol was different so we had to figure it out before writing the code... Hopefully through this post and the references you will have sufficient background on how to crack the protocol.
 
 These are some similar sites for hacking cisbo parking sensors...
+
 http://www.underwaterrov.net/hacking-reverse-parking-sensors-with-an-arduino
 
 http://ishankarve.blogspot.co.uk/2011/06/decoding-ultrasonic-parking-sensor.html
@@ -15,12 +16,11 @@ http://www.mp3car.com/forum/mp3car-technical-hardware/hardware-development/12521
 ##Stuff used:
 #### Cisbo parking sensor kit
 
-![Cisbo box](![](https://github.com/rasikangutkar/ParkingSensor/blob/master/kit.jpg))
-
-![After unscrewing..](![](https://github.com/rasikangutkar/ParkingSensor/blob/master/board.jpg))
+![Cisbo Sensor Box](https://github.com/rasikangutkar/ParkingSensor/blob/master/kit.jpg)
+![After unscrewing..]((https://github.com/rasikangutkar/ParkingSensor/blob/master/board.jpg))
 
 ####Arduino Due
-![Arduino Due..](![](https://github.com/rasikangutkar/ParkingSensor/blob/master/due.jpg))
+![Arduino Due..]((https://github.com/rasikangutkar/ParkingSensor/blob/master/due.jpg))
 
 ####Saleae Logic Analyzer
 
