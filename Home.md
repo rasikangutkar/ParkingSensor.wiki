@@ -1,4 +1,4 @@
-# ParkingSensor
+![](https://github.com/rasikangutkar/ParkingSensor/blob/master/IMG_20160628_133641319.jpg)# ParkingSensor
 Cisbo parking sensor connected via Arduino Due.
 
 This post describes how to hack into a cisbo parking sensor and connect it to an Arduino Due. The main focus of this post is on understanding the protocol rather than the code... I had come across various links hacking Cisbo parking sensor kits but the protocol was different so we had to figure it out before writing the code... Hopefully through this post and the references you will have sufficient background on how to crack the protocol.
