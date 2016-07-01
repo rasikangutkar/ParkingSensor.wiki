@@ -1,4 +1,4 @@
-![](https://github.com/rasikangutkar/ParkingSensor/blob/master/IMG_20160628_133641319.jpg)# ParkingSensor
+# ParkingSensor
 Cisbo parking sensor connected via Arduino Due.
 
 This post describes how to hack into a cisbo parking sensor and connect it to an Arduino Due. The main focus of this post is on understanding the protocol rather than the code... I had come across various links hacking Cisbo parking sensor kits but the protocol was different so we had to figure it out before writing the code... Hopefully through this post and the references you will have sufficient background on how to crack the protocol.
@@ -12,28 +12,40 @@ http://www.mp3car.com/forum/mp3car-technical-hardware/hardware-development/12521
 
 
 
-#Stuff used:
-- Cisbo parking sensor kit
+##Stuff used:
+#### Cisbo parking sensor kit
 
-- Arduino Due
+![Cisbo box](![](https://github.com/rasikangutkar/ParkingSensor/blob/master/kit.jpg))
 
-- Saleae Logic Analyzer
+![After unscrewing..](![](https://github.com/rasikangutkar/ParkingSensor/blob/master/board.jpg))
 
-- Bread Board
+####Arduino Due
+![Arduino Due..](![](https://github.com/rasikangutkar/ParkingSensor/blob/master/due.jpg))
 
-- Jumper wires
+####Saleae Logic Analyzer
 
-#Set up
+#### Bread Board
 
-#Cracking the protocol
+####Jumper wires
 
-As mentioned before the focus of this post is on cracking the protocol and giving you an idea on what to expect when hacking to your own parking sensor...
+##Set up to run this version
 
-- Previous protocol: 
+1. First unscrew the cisbo sensor.
+2. Connect the display and connect the data pin of the sensor to an Arduino Digital I/O pin as seen in the picture.
+3. Connect the 12V D.C.
+4. Run the file "test.ino". Should be similar to the picture below.
+5. Finally run the file parkingSensorZoning.ino --- You will get information about the zone for each region.
+6. Done!  
+
+##Cracking the protocol
+
+As mentioned before the focus of this post is on cracking the protocol and giving you an idea on what to expect when hacking into your own parking sensor...
+
+### Previous protocols: 
 
 To my understanding the protocol used is different for different cisbo models. The referenced cisbo models outputted the distance of each sensor on the line.
 
--Overview of the protocol: 
+###Overview of this protocol: 
 
 1. There are two regions made up of two sensors each : A & B make up Region 1 while C & D sensors make up Region 2.
 
